@@ -1,0 +1,13 @@
+.env
+node_modules/
+output/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
+
+# Not published: outlines digitized from Dolan's research, never used in published maps
+named-faults/dolan/
+# Downloaded on first use by eq_functions.read_qfaults() when ../geodata isn't present
+input/Qfaults_GIS.zip
+# Replaced by input/california-counties-tiger-2024.geojson
+input/california-counties.geojson

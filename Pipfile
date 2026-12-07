@@ -1,0 +1,28 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+geopandas = "*"
+pandas = "*"
+jupyterlab = "*"
+shapely = "*"
+matplotlib = "*"
+fiona="1.9.5"
+python-slugify = "*"
+altair = "*"
+altair-latimes = "*"
+jenkspy = "*"
+openpyxl = "*"
+rasterio = "*"
+xarray = "*"
+rioxarray = "*"
+netcdf4 = "*"
+pygmt = "*"
+pyogrio = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.8"
